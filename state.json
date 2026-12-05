@@ -3,6 +3,7 @@
  "feeds": {
   "openai-news": {
    "seen": [
+    "https://openai.com/index/joint-statement-recent-advances-cryptography",
     "https://openai.com/index/expanding-ai-access-california-government",
     "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
     "https://openai.com/business/customer-stories/intuit",
@@ -84,6 +85,7 @@
   },
   "anthropic-news": {
    "seen": [
+    "/news/joint-statement-cryptography",
     "/news/joint-statement-post-quantum-cryptography",
     "/news/s1-sec",
     "/news/ipo-close",
@@ -486,6 +488,7 @@
   },
   "verge-ai": {
    "seen": [
+    "https://www.theverge.com/?p=1049436",
     "https://www.theverge.com/?p=1050553",
     "https://www.theverge.com/?p=1050304",
     "https://www.theverge.com/?p=1050110",
