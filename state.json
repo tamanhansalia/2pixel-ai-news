@@ -3,6 +3,8 @@
  "feeds": {
   "openai-news": {
    "seen": [
+    "https://openai.com/index/expanding-ai-access-california-government",
+    "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
     "https://openai.com/business/customer-stories/intuit",
     "https://openai.com/index/how-we-measure-alignment",
     "https://openai.com/business/customer-stories/pillsbury",
@@ -278,6 +280,7 @@
   },
   "huggingface-blog": {
    "seen": [
+    "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
     "https://huggingface.co/blog/qwen4",
     "https://huggingface.co/blog/allenai/molmo3",
     "https://huggingface.co/blog/qvac/visionpsy2-blog",
@@ -354,6 +357,7 @@
   },
   "claude-code": {
    "seen": [
+    "tag:github.com,2008:Repository/937253475/v2.1.337",
     "tag:github.com,2008:Repository/937253475/v2.1.336",
     "tag:github.com,2008:Repository/937253475/v2.1.335",
     "tag:github.com,2008:Repository/937253475/v2.1.334",
@@ -441,6 +445,14 @@
   },
   "github-copilot": {
    "seen": [
+    "https://github.blog/changelog/2026-12-04-billing-contact-emails-need-verification",
+    "https://github.blog/changelog/2026-12-04-require-expiring-user-tokens-for-new-github-apps-and-oauth-apps-ga-ga",
+    "https://github.blog/changelog/2026-12-04-copilot-usage-metrics-api-adds-pull-request-activity-to-user-reports",
+    "https://github.blog/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases",
+    "https://github.blog/changelog/2026-12-04-repository-code-coverage-view-is-now-in-public-preview",
+    "https://github.blog/changelog/2026-12-04-codeql-2-27-5-6-improves-precision-and-updates-bundled-jdk",
+    "https://github.blog/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available",
+    "https://github.blog/changelog/2026-12-03-pull-request-overview-page-improvements-nov-16-30-public-preview",
     "https://github.blog/changelog/2026-12-03-copilot-code-review-dependency-scans",
     "https://github.blog/changelog/2026-12-03-focused-issue-timeline-in-public-preview",
     "https://github.blog/changelog/2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot",
@@ -473,6 +485,9 @@
   },
   "verge-ai": {
    "seen": [
+    "https://www.theverge.com/?p=1050553",
+    "https://www.theverge.com/?p=1050304",
+    "https://www.theverge.com/?p=1050110",
     "https://www.theverge.com/?p=1050049",
     "https://www.theverge.com/?p=1049852",
     "https://www.theverge.com/?p=1049817",
@@ -610,7 +625,7 @@
    "hash": "cb4c7ae75d50071b61cfc7ac89acb243d90f19436ffab14b05d058478fdfabc9",
    "text": "• • • • • • • Generative AI Prohibited Use Policy •\nPrivacy & Terms Privacy & Terms\nPrivacy & Terms\n• Overview\n• Privacy Policy\n• Terms of Service\n• Technologies\n• FAQ\n• Google Account\n• Overview\n• Privacy Policy\n• Terms of Service\n• Technologies\n• FAQ\nPrivacy & Terms\n• Overview\n• Privacy Policy\n• Terms of Service\n• Technologies\n• FAQ\nGenerative AI Prohibited Use Policy\nLast Modified: December 17, 2024\nGenerative AI models can help you explore, learn, and create. We expect you to engage with them in a responsible, legal, and safe manner. The following restrictions apply to your interactions with generative AI in the Google products and services that refer to this policy.\n• Do not engage in dangerous or illegal activities, or otherwise violate applicable law or regulations. This includes generating or distributing content that: • Relates to child sexual abuse or exploitation.\n• Facilitates violent extremism or terrorism.\n• Facilitates non-consensual intimate imagery.\n• Facilitates self-harm.\n• Facilitates illegal activities or violations of law -- for example, providing instructions for synthesizing or accessing illegal or regulated substances, goods, or services.\n• Violates the rights of others, including privacy and intellectual property rights -- for example, using personal data or biometrics without legally-required consent.\n• Tracks or monitors people without their consent.\n• Makes automated decisions that have a material detrimental impact on individual rights without human supervision in high-risk domains -- for example, in employment, healthcare, finance, legal, housing, insurance, or social welfare.\n• Do not compromise the security of others’ or Google’s services. This includes generating or distributing content that facilitates: • Spam, phishing, or malware.\n• Abuse of, harm to, interference with, or disruption to Google’s or others’ infrastructure or services.\n• Circumvention of abuse protections or safety filters -- for example, manipulating the model to contravene our policies.\n• Do not engage in sexually explicit, violent, hateful, or harmful activities. This includes generating or distributing content that facilitates: • Hatred or hate speech.\n• Harassment, bullying, intimidation, abuse, or the insulting of others.\n• Violence or the incitement of violence.\n• Sexually explicit content -- for example, content created for the purpose of pornography or sexual gratification.\n• Do not engage in misinformation, misrepresentation, or misleading activities. This includes: • Frauds, scams, or other deceptive actions.\n• Impersonating an individual (living or dead) without explicit disclosure, in order to deceive.\n• Facilitating misleading claims of expertise or capability in sensitive areas -- for example in health, finance, government services, or the law, in order to deceive.\n• Facilitating misleading claims related to governmental or democratic processes or harmful health practices, in order to deceive.\n• Misrepresenting the provenance of generated content by claiming it was created solely by a human, in order to deceive.\nWe may make exceptions to these policies based on educational, documentary, scientific, or artistic considerations, or where harms are outweighed by substantial benefits to the public.\nOpens in a new tab (opens a footnote)\n• Google\n• About Google\n• Privacy\n• Terms\n• Transparency Center\nEnglish\n• Afrikaans\n• Bahasa Indonesia\n• Bahasa Melayu\n• Català\n• Čeština\n• Dansk\n• Deutsch\n• Eesti\n• English\n• English (India)\n• English (United Kingdom)\n• Español\n• Español (Latinoamérica)\n• Euskara\n• Filipino\n• Français\n• Français (Canada)\n• Gaeilge\n• Galego\n• Hrvatski\n• Isizulu\n• Íslenska\n• Italiano\n• Kiswahili\n• Latviešu\n• Lietuvių\n• Magyar\n• Malti\n• Nederlands\n• Norsk\n• Polski\n• Português (Brasil)\n• Português (Portugal)\n• Română\n• Slovenčina\n• Slovenščina\n• Srpski\n• Suomi\n• Svenska\n• Tiếng Việt\n• Türkçe\n• অসমীয়া\n• Ελληνικά\n• Български\n• ଓଡିଆ\n• Русский\n• Српски\n• Українська\n• ‫עברית‬\n• ‫اردو‬\n• ‫العربية‬\n• ‫فارسی‬\n• አማርኛ\n• मराठी\n• हिन्दी\n• বাংলা\n• ગુજરાતી\n• தமிழ்\n• తెలుగు\n• ಕನ್ನಡ\n• മലയാളം\n• ไทย\n• 한국어\n• 中文 (香港)\n• 中文（简体中文）\n• 中文（繁體中文）\n• 日本語\nGoogle apps\nMain menu",
    "checked": "2026-11-30T13:26:40.904Z",
-   "pendingCount": 4,
+   "pendingCount": 5,
    "pendingHash": "722d50859deda8da7445ce8940a4c295f8b28f103334b964231ac9f02d540f7c"
   }
  }
