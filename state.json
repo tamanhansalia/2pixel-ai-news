@@ -3,6 +3,7 @@
  "feeds": {
   "openai-news": {
    "seen": [
+    "https://openai.com/index/millennium-expands-openai-access",
     "https://openai.com/index/joint-statement-recent-advances-cryptography",
     "https://openai.com/index/expanding-ai-access-california-government",
     "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
@@ -284,6 +285,7 @@
   },
   "huggingface-blog": {
    "seen": [
+    "https://huggingface.co/blog/ssh-post-quantum",
     "https://huggingface.co/blog/harness-adapters-for-all",
     "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
     "https://huggingface.co/blog/qwen4",
@@ -493,6 +495,9 @@
   },
   "verge-ai": {
    "seen": [
+    "https://www.theverge.com/?p=1051816",
+    "https://www.theverge.com/?post_type=vm_package&p=1051634",
+    "https://www.theverge.com/?p=1051811",
     "https://www.theverge.com/?p=1051371",
     "https://www.theverge.com/?p=1049105",
     "https://www.theverge.com/?p=1051081",
@@ -545,6 +550,7 @@
   },
   "tldr-ai": {
    "seen": [
+    "https://tldr.tech/ai/2026-12-08",
     "https://tldr.tech/ai/2026-12-07",
     "https://tldr.tech/ai/2026-12-04",
     "https://tldr.tech/ai/2026-12-03",
@@ -576,6 +582,7 @@
   },
   "bens-bites": {
    "seen": [
+    "https://www.bensbites.com/p/i-dunno-why-i-make-some-things",
     "https://www.bensbites.com/p/how-do-you-know-what-to-ask-ai",
     "https://www.bensbites.com/p/commitment-issues-app-edition",
     "https://www.bensbites.com/p/my-wife-thinks-ai-is-a-person",
