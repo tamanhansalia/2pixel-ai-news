@@ -3,6 +3,9 @@
  "feeds": {
   "openai-news": {
    "seen": [
+    "https://openai.com/index/violence-interventions-in-chatgpt",
+    "https://openai.com/index/mazda-openai-automotive-design-astra",
+    "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
     "https://openai.com/index/vulnerability-response-with-ai",
     "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
     "https://openai.com/index/millennium-expands-openai-access",
@@ -186,6 +189,8 @@
   },
   "google-ai-blog": {
    "seen": [
+    "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+    "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
     "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
     "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
     "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
@@ -290,6 +295,8 @@
   },
   "huggingface-blog": {
    "seen": [
+    "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+    "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
     "https://huggingface.co/blog/recall-eval",
     "https://huggingface.co/blog/allenai/specter3",
     "https://huggingface.co/blog/ssh-post-quantum",
@@ -371,6 +378,7 @@
   },
   "claude-code": {
    "seen": [
+    "tag:github.com,2008:Repository/937253475/v2.1.341",
     "tag:github.com,2008:Repository/937253475/v2.1.340",
     "tag:github.com,2008:Repository/937253475/v2.1.339",
     "tag:github.com,2008:Repository/937253475/v2.1.337",
@@ -466,6 +474,8 @@
   },
   "github-copilot": {
    "seen": [
+    "https://github.blog/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga",
+    "https://github.blog/changelog/2026-12-07-github-copilot-in-visual-studio-november-update-2",
     "https://github.blog/changelog/2026-12-08-dependabot-will-require-docker-v23-or-higher-ga",
     "https://github.blog/changelog/2026-12-08-dependabot-alerts-on-inactive-repos-on-github-com-move-to-cold-storage-ga",
     "https://github.blog/changelog/2026-12-08-manage-custom-pattern-dry-runs-via-rest-api",
@@ -511,6 +521,9 @@
   },
   "verge-ai": {
    "seen": [
+    "https://www.theverge.com/?p=1053443",
+    "https://www.theverge.com/?p=1052926",
+    "https://www.theverge.com/?p=1052977",
     "https://www.theverge.com/?p=1052532",
     "https://www.theverge.com/?p=1052708",
     "https://www.theverge.com/?p=1052360",
