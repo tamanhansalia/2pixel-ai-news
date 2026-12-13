@@ -425,6 +425,7 @@
   },
   "codex-cli": {
    "seen": [
+    "tag:github.com,2008:Repository/965415649/rust-v0.177.4",
     "tag:github.com,2008:Repository/965415649/rust-v0.177.3",
     "tag:github.com,2008:Repository/965415649/rust-v0.177.2",
     "tag:github.com,2008:Repository/965415649/rust-v0.177.1",
@@ -503,6 +504,7 @@
   },
   "github-copilot": {
    "seen": [
+    "https://github.blog/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk",
     "https://github.blog/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot",
     "https://github.blog/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga",
     "https://github.blog/changelog/2026-12-10-issue-statuses-and-repository-boards-public-preview-improvements-public-preview",
