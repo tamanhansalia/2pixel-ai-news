@@ -3,6 +3,12 @@
  "feeds": {
   "openai-news": {
    "seen": [
+    "https://openai.com/index/is-insurance-the-answer",
+    "https://openai.com/index/meet-skydive",
+    "https://openai.com/index/preserving-human-understanding",
+    "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+    "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+    "https://openai.com/business/customer-stories/mixi-codex",
     "https://openai.com/index/introducing-gpt-6-3-astra",
     "https://openai.com/business/customer-stories/mozilla-firefox-security",
     "https://openai.com/index/investing-in-san-francisco-housing",
@@ -504,6 +510,7 @@
   },
   "github-copilot": {
    "seen": [
+    "https://github.blog/changelog/2026-12-14-package-firewall-now-supports-pypi-packages",
     "https://github.blog/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk",
     "https://github.blog/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot",
     "https://github.blog/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga",
@@ -561,6 +568,13 @@
   },
   "verge-ai": {
    "seen": [
+    "https://www.theverge.com/?p=1055846",
+    "https://www.theverge.com/?p=1055610",
+    "https://www.theverge.com/?p=1055729",
+    "https://www.theverge.com/?p=1055800",
+    "https://www.theverge.com/?p=1055733",
+    "https://www.theverge.com/?p=1055677",
+    "https://www.theverge.com/?p=1049447",
     "https://www.theverge.com/?p=1055420",
     "https://www.theverge.com/?p=1055225",
     "https://www.theverge.com/?p=1055263",
@@ -641,6 +655,7 @@
   },
   "tldr-ai": {
    "seen": [
+    "https://tldr.tech/ai/2026-12-14",
     "https://tldr.tech/ai/2026-12-11",
     "https://tldr.tech/ai/2026-12-10",
     "https://tldr.tech/ai/2026-12-09",
