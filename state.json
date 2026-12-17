@@ -221,6 +221,7 @@
   },
   "google-ai-blog": {
    "seen": [
+    "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
     "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
     "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
     "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
@@ -336,6 +337,7 @@
   },
   "huggingface-blog": {
    "seen": [
+    "https://huggingface.co/blog/smolswarm",
     "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
     "https://huggingface.co/blog/tokenizers-v1-release",
     "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
@@ -617,6 +619,8 @@
   },
   "verge-ai": {
    "seen": [
+    "https://www.theverge.com/?p=1057751",
+    "https://www.theverge.com/?p=1057810",
     "https://www.theverge.com/?p=1057612",
     "https://www.theverge.com/?p=1057620",
     "https://www.theverge.com/?p=1057321",
@@ -719,6 +723,7 @@
   },
   "tldr-ai": {
    "seen": [
+    "https://tldr.tech/ai/2026-12-17",
     "https://tldr.tech/ai/2026-12-16",
     "https://tldr.tech/ai/2026-12-15",
     "https://tldr.tech/ai/2026-12-14",
