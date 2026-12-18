@@ -341,6 +341,7 @@
   },
   "huggingface-blog": {
    "seen": [
+    "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
     "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
     "https://huggingface.co/blog/allenai/molmo3-vllm",
     "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
