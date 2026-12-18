@@ -3,6 +3,9 @@
  "feeds": {
   "openai-news": {
    "seen": [
+    "https://openai.com/index/human-oversight-of-ai-research",
+    "https://openai.com/index/how-we-built-intelligent-ui",
+    "https://openai.com/index/market-beyond-your-means",
     "https://openai.com/index/introducing-gpt-live-1-2",
     "https://openai.com/index/global-post-election-report",
     "https://openai.com/business/customer-stories/perfectted",
@@ -146,6 +149,7 @@
   },
   "deepmind-blog": {
    "seen": [
+    "https://deepmind.google/blog/introducing-gemini-helium/",
     "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
     "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
     "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
@@ -223,6 +227,7 @@
   },
   "google-ai-blog": {
    "seen": [
+    "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
     "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
     "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
     "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
@@ -447,6 +452,7 @@
   },
   "claude-code": {
    "seen": [
+    "tag:github.com,2008:Repository/937253475/v2.1.353",
     "tag:github.com,2008:Repository/937253475/v2.1.352",
     "tag:github.com,2008:Repository/937253475/v2.1.351",
     "tag:github.com,2008:Repository/937253475/v2.1.350",
@@ -561,6 +567,9 @@
   },
   "github-copilot": {
    "seen": [
+    "https://github.blog/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026",
+    "https://github.blog/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials",
+    "https://github.blog/changelog/2026-12-18-gemini-helium-in-github-copilot",
     "https://github.blog/changelog/2026-12-18-ai-scan-support-for-cryptographic-strength-and-pqc-migration-alerts-public-previ",
     "https://github.blog/changelog/2026-12-18-standalone-policy-for-copilot-in-github-mobile-ga",
     "https://github.blog/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics",
