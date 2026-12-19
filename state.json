@@ -3,6 +3,8 @@
  "feeds": {
   "openai-news": {
    "seen": [
+    "https://openai.com/business/customer-stories/qodo",
+    "https://openai.com/index/faster-inference-with-etched",
     "https://openai.com/index/human-oversight-of-ai-research",
     "https://openai.com/index/how-we-built-intelligent-ui",
     "https://openai.com/index/market-beyond-your-means",
@@ -651,6 +653,8 @@
   },
   "verge-ai": {
    "seen": [
+    "https://www.theverge.com/?p=1059712",
+    "https://www.theverge.com/?p=1059671",
     "https://www.theverge.com/?p=1059029",
     "https://www.theverge.com/?p=1058774",
     "https://www.theverge.com/?p=1058656",
