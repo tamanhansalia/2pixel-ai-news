@@ -3,6 +3,8 @@
  "feeds": {
   "openai-news": {
    "seen": [
+    "https://openai.com/index/introducing-gpt-6-2-cyber",
+    "https://openai.com/business/learn/firmware-vulnerability-research-with-codex",
     "https://openai.com/index/voyager",
     "https://openai.com/index/gpt-ada-physics",
     "https://openai.com/index/next-generation-game-development",
@@ -122,6 +124,7 @@
   },
   "anthropic-news": {
    "seen": [
+    "/news/updating-claudes-constitution",
     "/news/expanding-safeguards-ai-research",
     "/news/policy-principles-embedded-evaluators",
     "/news/disrupting-deceptive-recruitment-russia",
@@ -234,6 +237,7 @@
   },
   "google-ai-blog": {
    "seen": [
+    "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
     "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
     "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
     "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
@@ -354,6 +358,8 @@
   },
   "huggingface-blog": {
    "seen": [
+    "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+    "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
     "https://huggingface.co/blog/qwen4-harness-adapters",
     "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
     "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
@@ -459,6 +465,7 @@
   },
   "claude-code": {
    "seen": [
+    "tag:github.com,2008:Repository/937253475/v2.1.354",
     "tag:github.com,2008:Repository/937253475/v2.1.353",
     "tag:github.com,2008:Repository/937253475/v2.1.352",
     "tag:github.com,2008:Repository/937253475/v2.1.351",
@@ -574,6 +581,9 @@
   },
   "github-copilot": {
    "seen": [
+    "https://github.blog/changelog/2026-12-21-email-notification-fixes-on-github-com",
+    "https://github.blog/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot",
+    "https://github.blog/changelog/2026-12-21-issue-timeline-preview-on-by-default-and-draft-issue-status",
     "https://github.blog/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot",
     "https://github.blog/changelog/2026-12-21-new-webhook-event-for-sarif-processing-completion",
     "https://github.blog/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026",
@@ -660,6 +670,8 @@
   },
   "verge-ai": {
    "seen": [
+    "https://www.theverge.com/?p=1060317",
+    "https://www.theverge.com/?p=1059554",
     "https://www.theverge.com/?p=1060096",
     "https://www.theverge.com/?p=1056947",
     "https://www.theverge.com/?p=1060034",
