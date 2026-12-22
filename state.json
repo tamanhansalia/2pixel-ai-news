@@ -3,6 +3,7 @@
  "feeds": {
   "openai-news": {
    "seen": [
+    "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
     "https://openai.com/index/introducing-gpt-6-2-cyber",
     "https://openai.com/business/learn/firmware-vulnerability-research-with-codex",
     "https://openai.com/index/voyager",
@@ -124,6 +125,7 @@
   },
   "anthropic-news": {
    "seen": [
+    "/news/piloting-a-speed-limit",
     "/news/updating-claudes-constitution",
     "/news/expanding-safeguards-ai-research",
     "/news/policy-principles-embedded-evaluators",
@@ -670,6 +672,7 @@
   },
   "verge-ai": {
    "seen": [
+    "https://www.theverge.com/?p=1060680",
     "https://www.theverge.com/?p=1060317",
     "https://www.theverge.com/?p=1059554",
     "https://www.theverge.com/?p=1060096",
