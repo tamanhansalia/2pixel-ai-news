@@ -3,6 +3,7 @@
  "feeds": {
   "openai-news": {
    "seen": [
+    "https://openai.com/index/opening-an-openai-office-in-canada",
     "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
     "https://openai.com/index/introducing-gpt-6-2-cyber",
     "https://openai.com/business/learn/firmware-vulnerability-research-with-codex",
@@ -161,6 +162,7 @@
   },
   "deepmind-blog": {
    "seen": [
+    "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
     "https://deepmind.google/blog/introducing-gemini-helium/",
     "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
     "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
@@ -288,6 +290,7 @@
   },
   "mistral-news": {
    "seen": [
+    "https://mistral.ai/news/mistral-discovery/",
     "https://mistral.ai/news/mistral-5/",
     "https://mistral.ai/news/mistral-crash-dynamics/",
     "https://mistral.ai/news/keyrings-textorca-watermark/",
@@ -584,6 +587,8 @@
   },
   "github-copilot": {
    "seen": [
+    "https://github.blog/changelog/2026-12-22-secret-scanning-adds-a-detector-for-confluent",
+    "https://github.blog/changelog/2026-12-22-public-monitoring-adds-alerts-for-generic-patterns",
     "https://github.blog/changelog/2026-12-21-email-notification-fixes-on-github-com",
     "https://github.blog/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot",
     "https://github.blog/changelog/2026-12-21-issue-timeline-preview-on-by-default-and-draft-issue-status",
@@ -673,6 +678,7 @@
   },
   "verge-ai": {
    "seen": [
+    "https://www.theverge.com/?p=1060907",
     "https://www.theverge.com/?p=1060822",
     "https://www.theverge.com/?p=1060680",
     "https://www.theverge.com/?p=1060317",
@@ -795,6 +801,7 @@
   },
   "tldr-ai": {
    "seen": [
+    "https://tldr.tech/ai/2026-12-22",
     "https://tldr.tech/ai/2026-12-21",
     "https://tldr.tech/ai/2026-12-18",
     "https://tldr.tech/ai/2026-12-17",
