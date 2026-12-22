@@ -3,6 +3,8 @@
  "feeds": {
   "openai-news": {
    "seen": [
+    "https://openai.com/index/chatgpt-financial-services-updates",
+    "https://openai.com/index/openai-safety-cases-update",
     "https://openai.com/index/opening-an-openai-office-in-canada",
     "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
     "https://openai.com/index/introducing-gpt-6-2-cyber",
@@ -470,6 +472,7 @@
   },
   "claude-code": {
    "seen": [
+    "tag:github.com,2008:Repository/937253475/v2.1.356",
     "tag:github.com,2008:Repository/937253475/v2.1.355",
     "tag:github.com,2008:Repository/937253475/v2.1.354",
     "tag:github.com,2008:Repository/937253475/v2.1.353",
@@ -678,6 +681,7 @@
   },
   "verge-ai": {
    "seen": [
+    "https://www.theverge.com/?p=1061344",
     "https://www.theverge.com/?p=1060907",
     "https://www.theverge.com/?p=1060822",
     "https://www.theverge.com/?p=1060680",
