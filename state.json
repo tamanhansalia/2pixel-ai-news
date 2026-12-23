@@ -472,6 +472,7 @@
   },
   "claude-code": {
    "seen": [
+    "tag:github.com,2008:Repository/937253475/v2.1.357",
     "tag:github.com,2008:Repository/937253475/v2.1.356",
     "tag:github.com,2008:Repository/937253475/v2.1.355",
     "tag:github.com,2008:Repository/937253475/v2.1.354",
@@ -507,6 +508,7 @@
   },
   "codex-cli": {
    "seen": [
+    "tag:github.com,2008:Repository/965415649/rust-v0.180.0",
     "tag:github.com,2008:Repository/965415649/rust-v0.179.0",
     "tag:github.com,2008:Repository/965415649/rust-v0.178.0",
     "tag:github.com,2008:Repository/965415649/rust-v0.177.4",
@@ -681,6 +683,7 @@
   },
   "verge-ai": {
    "seen": [
+    "https://www.theverge.com/?p=1061790",
     "https://www.theverge.com/?p=1061344",
     "https://www.theverge.com/?p=1060907",
     "https://www.theverge.com/?p=1060822",
