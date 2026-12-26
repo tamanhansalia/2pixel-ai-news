@@ -5,8 +5,10 @@
 // No AI summaries.
 //
 // Env:
-//   DISCORD_WEBHOOK_URL  webhook for #🚨-updates (required unless DRY_RUN=1)
+//   DISCORD_WEBHOOK_URL  webhook for #🆕┃updates (required unless DRY_RUN=1)
 //   DISCORD_ROLE_ID      role to ping (optional, e.g. the "AI News" role)
+//   DISCORD_AVATAR_URL   bot avatar image URL (defaults to 2PixelSpace brand avatar)
+//   GITHUB_TOKEN         optional GitHub token for higher GitHub releases API limits
 //   DRY_RUN=1            print posts instead of sending them
 //   STATE_FILE           defaults to ./state.json
 //   ONLY=id1,id2         only check these source ids (testing)
@@ -17,6 +19,9 @@ import { SOURCES, CATEGORIES } from "./sources.mjs";
 
 const WEBHOOK = process.env.DISCORD_WEBHOOK_URL || "";
 const ROLE_ID = (process.env.DISCORD_ROLE_ID || "").trim();
+const AVATAR_URL = (process.env.DISCORD_AVATAR_URL || "https://www.2pixelspace.com/social-avatar.png").trim();
+const GITHUB_TOKEN = (process.env.GITHUB_TOKEN || "").trim();
+const WEBHOOK_NAME = "2Pixel AI News";
 const DRY_RUN = process.env.DRY_RUN === "1";
 const STATE_FILE = process.env.STATE_FILE || new URL("./state.json", import.meta.url).pathname;
 const ONLY = (process.env.ONLY || "").split(",").map((s) => s.trim()).filter(Boolean);
@@ -195,20 +200,88 @@ function removedLines(oldText, newText) {
   return oldText.split("\n").filter((l) => l.length > 25 && !now.has(l));
 }
 
+function cleanMarkdown(md = "") {
+  return md
+    .replace(/<!--[\s\S]*?-->/g, "")
+    .replace(/^#{1,6}\s+/gm, "")
+    .replace(/\[([^\]]+)\]\((https?:\/\/[^)]+)\)/g, "$1")
+    .replace(/[*_`~]/g, "")
+    .replace(/\r\n/g, "\n")
+    .replace(/\n{3,}/g, "\n\n")
+    .trim();
+}
+
+async function fetchGithubReleases(src) {
+  const headers = {
+    "user-agent": UA,
+    accept: "application/vnd.github+json",
+  };
+  if (GITHUB_TOKEN) headers.authorization = `Bearer ${GITHUB_TOKEN}`;
+  const res = await fetch(`https://api.github.com/repos/${src.repo}/releases?per_page=30`, {
+    headers,
+    signal: AbortSignal.timeout(25000),
+  });
+  if (!res.ok) throw new Error(`HTTP ${res.status}`);
+  const releases = await res.json();
+  return releases
+    .filter((r) => !r.draft && !r.prerelease)
+    .map((r) => {
+      const tagName = String(r.tag_name || "").trim();
+      const title = String(r.name || tagName).trim();
+      return {
+        id: `github:${src.repo}:${tagName}`,
+        tag: tagName,
+        title,
+        link: r.html_url || src.url,
+        date: r.published_at || r.created_at ? new Date(r.published_at || r.created_at) : null,
+        text: cleanMarkdown(r.body || ""),
+        image: "",
+      };
+    });
+}
+
 // ── Discord ───────────────────────────────────────────────────────────
+async function ensureWebhookProfile() {
+  if (DRY_RUN || !WEBHOOK || !AVATAR_URL) return;
+  try {
+    const infoRes = await fetch(WEBHOOK, { signal: AbortSignal.timeout(15000) });
+    if (!infoRes.ok) return;
+    const info = await infoRes.json();
+    if (info.avatar && info.name === WEBHOOK_NAME) return;
+    const imgRes = await fetch(AVATAR_URL, { signal: AbortSignal.timeout(15000) });
+    if (!imgRes.ok) return;
+    const mime = (imgRes.headers.get("content-type") || "image/png").split(";")[0].trim();
+    const b64 = Buffer.from(await imgRes.arrayBuffer()).toString("base64");
+    const patchRes = await fetch(WEBHOOK, {
+      method: "PATCH",
+      headers: { "content-type": "application/json" },
+      body: JSON.stringify({ name: WEBHOOK_NAME, avatar: `data:${mime};base64,${b64}` }),
+      signal: AbortSignal.timeout(15000),
+    });
+    if (patchRes.ok) console.log("[webhook] updated default name & avatar");
+    else console.error(`[webhook] profile update failed: HTTP ${patchRes.status}`);
+  } catch (err) {
+    console.error(`[webhook] profile sync skipped: ${err.message}`);
+  }
+}
+
 let pingedThisRun = false;
 async function post(src, embed) {
   const cat = CATEGORIES[src.category];
   const ping = ROLE_ID && !pingedThisRun; // one ping per run, not per post
   const payload = {
-    username: "2Pixel AI News",
+    username: WEBHOOK_NAME,
+    avatar_url: AVATAR_URL,
     content: ping ? `<@&${ROLE_ID}>` : "",
     allowed_mentions: { parse: [], roles: ping ? [ROLE_ID] : [] },
     embeds: [
       {
         color: cat.color,
         author: { name: `${cat.emoji} ${cat.label} · ${src.name}` },
-        footer: { text: `Source: ${new URL(embed.url || src.url).hostname.replace(/^www\./, "")}` },
+        footer: {
+          text: `Source: ${new URL(embed.url || src.url).hostname.replace(/^www\./, "")}`,
+          icon_url: AVATAR_URL,
+        },
         ...embed,
       },
     ],
@@ -252,6 +325,8 @@ function itemEmbed(src, item) {
 }
 
 // ── main ──────────────────────────────────────────────────────────────
+await ensureWebhookProfile();
+
 const queue = []; // { src, item }
 const failures = [];
 const now = Date.now();
@@ -286,8 +361,12 @@ for (const src of SOURCES) {
     }
 
     let items =
-      src.type === "links" ? parseLinks(await fetchText(src.url), src) : parseFeed(await fetchText(src.url));
-    if (!items.length) throw new Error("no items found");
+      src.type === "github-releases"
+        ? await fetchGithubReleases(src)
+        : src.type === "links"
+          ? parseLinks(await fetchText(src.url), src)
+          : parseFeed(await fetchText(src.url));
+    if (!items.length && src.type !== "github-releases") throw new Error("no items found");
     if (src.skipTitle) items = items.filter((i) => !src.skipTitle.test(i.title));
     // only look at the newest items (some feeds list their whole history)
     if (items.every((i) => i.date && !isNaN(i.date))) items.sort((a, b) => b.date - a.date);
@@ -295,6 +374,12 @@ for (const src of SOURCES) {
 
     const st = (state.feeds[src.id] ||= { seen: [] });
     const seen = new Set(st.seen);
+    const seenTags = new Set(
+      [...seen]
+        .filter((id) => typeof id === "string" && id.includes("/"))
+        .map((id) => id.slice(id.lastIndexOf("/") + 1)),
+    );
+    const isSeen = (item) => seen.has(item.id) || (item.tag ? seenTags.has(item.tag) : false);
     if (!st.seeded) {
       st.seen = items.map((i) => i.id).slice(0, SEEN_LIMIT);
       st.seeded = new Date().toISOString();
@@ -302,7 +387,7 @@ for (const src of SOURCES) {
       console.log(`[seed] ${src.id}: ${items.length} existing items`);
       continue;
     }
-    const fresh = items.filter((i) => !seen.has(i.id));
+    const fresh = items.filter((i) => !isSeen(i));
     for (const item of fresh) {
       if (item.date && !isNaN(item.date) && now - item.date.getTime() > MAX_AGE_DAYS * 864e5) {
         st.seen.unshift(item.id); // old item resurfaced, remember it silently

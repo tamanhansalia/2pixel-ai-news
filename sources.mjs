@@ -1,8 +1,9 @@
 // Every source the bot watches. Posts use the source's own title, text and link.
 //
-// type "feed"  : RSS / Atom feed. New items are posted.
-// type "links" : HTML page with article links (for sites without RSS).
-// type "page"  : A single page (terms, policies). Posts when its text changes.
+// type "feed"            : RSS / Atom feed. New items are posted.
+// type "github-releases" : GitHub Releases REST API (skips drafts & prereleases so alpha floods never hide stable releases).
+// type "links"           : HTML page with article links (for sites without RSS).
+// type "page"            : A single page (terms, policies). Posts when its text changes.
 //
 // category controls the label and colour of the Discord post.
 
@@ -34,14 +35,14 @@ export const SOURCES = [
     url: "https://huggingface.co/blog/feed.xml" },
 
   // ── AI agents and coding tools: new releases ───────────────────────
-  { id: "claude-code", name: "Claude Code", category: "agent", type: "feed",
-    url: "https://github.com/anthropics/claude-code/releases.atom",
+  { id: "claude-code", name: "Claude Code", category: "agent", type: "github-releases",
+    repo: "anthropics/claude-code", url: "https://github.com/anthropics/claude-code/releases",
     titlePrefix: "Claude Code ", skipTitle: NO_PRERELEASE },
-  { id: "codex-cli", name: "OpenAI Codex", category: "agent", type: "feed",
-    url: "https://github.com/openai/codex/releases.atom",
+  { id: "codex-cli", name: "OpenAI Codex", category: "agent", type: "github-releases",
+    repo: "openai/codex", url: "https://github.com/openai/codex/releases",
     titlePrefix: "Codex ", skipTitle: NO_PRERELEASE },
-  { id: "gemini-cli", name: "Gemini CLI", category: "agent", type: "feed",
-    url: "https://github.com/google-gemini/gemini-cli/releases.atom",
+  { id: "gemini-cli", name: "Gemini CLI", category: "agent", type: "github-releases",
+    repo: "google-gemini/gemini-cli", url: "https://github.com/google-gemini/gemini-cli/releases",
     titlePrefix: "Gemini CLI ", skipTitle: NO_PRERELEASE },
   { id: "cursor", name: "Cursor", category: "agent", type: "feed",
     url: "https://cursor.com/changelog/rss.xml" },
