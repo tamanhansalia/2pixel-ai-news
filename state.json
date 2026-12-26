@@ -595,6 +595,7 @@
   },
   "github-copilot": {
    "seen": [
+    "https://github.blog/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors",
     "https://github.blog/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains",
     "https://github.blog/changelog/2026-12-23-secret-scanning-adds-crowdstrike-and-godaddy-detectors",
     "https://github.blog/changelog/2026-12-22-secret-scanning-adds-a-detector-for-confluent",
