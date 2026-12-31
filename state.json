@@ -371,6 +371,7 @@
   },
   "huggingface-blog": {
    "seen": [
+    "https://huggingface.co/blog/agentic-resource-discovery",
     "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
     "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
     "https://huggingface.co/blog/qwen4-harness-adapters",
